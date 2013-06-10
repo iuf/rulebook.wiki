@@ -29,7 +29,7 @@ Make sure that the label is contained within the section title and brackets.
 
 ## Lists
 
-`\begin` and `\end{itemize}` should be on their own line.
+`\begin{itemize}` and `\end{itemize}` should be on their own line.
 
 When using nested lists, tab the second level in.
 
