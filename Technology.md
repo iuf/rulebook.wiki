@@ -23,14 +23,3 @@ There is an online book which gives a very good introduction:
 Our git repository is hosted on [GitHub](https://github.com), an online platform for git repositories. It is possible to browse and download repositories, see all the changes made and collaborate with other people.
 
 The rulebook repository is located at: https://github.com/iuf/rulebook
-
-# Writing Guidelines
-
-## Roadmap
-
-1. Port the old [2012-Rulebook](https://unicycling.org/files/IUF_Rules_2012_english.pdf) to the branch [2012](https://github.com/iuf/rulebook/tree/2012) on GitHub
-2. Make all the changes by the [passed proposals](http://rulebook.unicycling.org/proposals/passed) from the Rulebook commitee
-
-## LaTeX code style
-
-* Use one sentence per line, as git is a line-based version control system
