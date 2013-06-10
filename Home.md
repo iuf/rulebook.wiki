@@ -11,7 +11,7 @@ Welcome to the rulebook wiki! Please notice there is a second page about [techno
 
 * **Use one sentence per line**, as git is a line-based version control system
 * Add a new line before every new section or subsection
-* Use a new line for a new paragraph within a section. Do not use `\\`
+* Use a blank line for a new paragraph within a section. Do not use `\\`
 
 ## Referencing and Label Conventions
 
