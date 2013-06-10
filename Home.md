@@ -26,3 +26,21 @@ When referencing a section, it should be labeled as follows:
     If you are a little kid you should still race unicycles.
 
 Make sure that the label is contained within the section title and brackets.
+
+## Lists
+
+`\begin` and `\end{itemize}` should be on their own line.
+
+When using nested lists, tab the second level in.
+
+For example:
+
+    \begin{itemize}
+    \item Item 1
+    \item Item 2
+        \begin{itemize}
+        \item Subitem 1
+        \item Subitem 2
+        \end{itemize}
+    \item Item 3
+    \end{itemize}
