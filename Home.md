@@ -1,6 +1,19 @@
-Welcome to the rulebook wiki!
+Welcome to the rulebook wiki! Please notice there is a second page about [technology](https://github.com/iuf/rulebook/wiki/Technology). 
 
-# Referencing and Label Conventions
+# Roadmap
+
+1. Port the old [2012-Rulebook](https://unicycling.org/files/IUF_Rules_2012_english.pdf) to the branch [2012](https://github.com/iuf/rulebook/tree/2012) on GitHub
+2. Make all the changes by the [passed proposals](http://rulebook.unicycling.org/proposals/passed) from the Rulebook commitee
+
+# Writing Guidelines
+
+## Linebreak Conventions
+
+* **Use one sentence per line**, as git is a line-based version control system
+* Add a new line before every new section or subsection
+* Use a new line for a new paragraph within a section. Do not use `\\`
+
+## Referencing and Label Conventions
 
 When referencing a section, it should be labeled as follows:
 
