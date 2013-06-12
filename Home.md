@@ -10,7 +10,7 @@ Welcome to the rulebook wiki! Please notice there is a second page about [techno
 ## Linebreak Conventions
 
 * **Use one sentence per line**, as git is a line-based version control system
-* Add a new line in the code before every new section or subsection
+* Add a new line in the code before every new section or subsection to make the code easier to read
 * Use a blank line for a new paragraph within a section. Do not use `\\`
 
 ## Referencing and Label Conventions
