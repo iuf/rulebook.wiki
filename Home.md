@@ -44,3 +44,15 @@ For example:
         \end{itemize}
     \item Item 3
     \end{itemize}
+
+## Quotes
+
+For quoting text, LaTeX automatically makes smart quotes (`“ ”`) around quoted text if you do the following (for general quoting text):
+``` ``This is a quote'' ``` (notice that ones at the end of the sentence are two single apostrophe marks)
+
+For single quotes:
+`` `This is a singled quoted phrase'``
+
+For inch markings (like for wheel sizes) you must use math mode (`$`) in order for LaTeX to not make the smart quotes. For example
+
+`Use only a 24$''$ inch wheel for this race.`
