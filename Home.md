@@ -9,6 +9,7 @@ Welcome to the rulebook wiki! Please notice there is a second page about [techno
 
 ## Commits
 * Use some keywords to describe the change, like in which part you did something or which bug you fixed
+* Include the name of the chapter or part changed
 * Write your commit message in present tense. [Why?](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 * Make sure you commit with the same email address as your Github account. This links the commit with your account. [How to set it up](https://help.github.com/articles/why-are-my-commits-linked-to-the-wrong-user)
 
