@@ -4,7 +4,7 @@
 
 | Branch | Description                    | Rulebook Versions/Files                                 |
 |--------|--------------------------------|---------------------------------------------------------|
-| master | Current Rulebook                | iuf-rulebook-current.pdf<br>iuf-rulebook-current-de.pdf, ... |
+| master | Current Rulebook               | iuf-rulebook-current.pdf<br>iuf-rulebook-current-de.pdf, ... |
 | $Year$ | Rulebook Version of the $Year$ | iuf-rulebook-$year$.pdf<br>iuf-rulebook-$Year$-de.pdf, ... |
 
 # Deploy
@@ -23,6 +23,8 @@ In the branch `2015` the file `${diff-filename}` may contain this lines:
 ```
 
 And the diff will run against the branches `2013` and `2011` and will create `iuf-rulebook-diff-2015-2013.pdf` and `iuf-rulebook-diff-2015-2011.pdf`.
+
+**Note**: For nice colors, you should of course diff a newer to an older version ;)
 
 ## Translations
 
