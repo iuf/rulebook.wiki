@@ -53,16 +53,16 @@ make translation $lang:de
 # diffs
 
 make diff
- -> Generates diffs for all diffs in english (see above): iuf-rulebook-diff-$branch-2013.pdf and iuf-rulebook-diff-$branch-2011.pdf
+ -> Generates diffs for all diffs in english (see above): iuf-rulebook-$branch-diff-2013.pdf and iuf-rulebook-$branch-diff-2011.pdf
 
 make diff $diff:2013
- -> Generates diff for the given version in english: iuf-rulebook-diff-$branch-2013.pdf
+ -> Generates diff for the given version in english: iuf-rulebook-$branch-diff-2013.pdf
 
 make diff $lang:de
- -> Generates diff for all diffs in the given language: iuf-rulebook-diff-$branch-2013-de.pdf and iuf-rulebook-diff-$branch-2011.pdf
+ -> Generates diff for all diffs in the given language: iuf-rulebook-$branch-diff-2013-de.pdf and iuf-rulebook-$branch-diff-2011.pdf
 
 make diff $diff:2013 $lang:de
- -> Generates diff for the given version in the given language: iuf-rulebook-$branch-2013-de.pdf
+ -> Generates diff for the given version in the given language: iuf-rulebook-$branch-diff-2013-de.pdf
 
 # Tailored editions
 
