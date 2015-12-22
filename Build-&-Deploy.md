@@ -42,41 +42,52 @@ Build with make. Available targets:
 
 ```
 make pdf
- -> Generates the rulebook in english: iuf-rulebook-$branch.pdf
+ -> Generates the rulebook in english
+ => iuf-rulebook-$branch.pdf
 
 # Translations
 
 make translation
- -> Generates rulebook in all available translations: iuf-rulebook-$branch-de.pdf, iuf-rulebook-$branch-ja.pdf, ...
+ -> Generates rulebook in all available translations
+ => iuf-rulebook-$branch-de.pdf, iuf-rulebook-$branch-ja.pdf, ...
 
-make translation $lang:de
- -> Generates a translated rulebook in german: iuf-rulebook-$branch-de.pdf
+make translation $lang=de
+ -> Generates a translated rulebook in german
+ => iuf-rulebook-$branch-de.pdf
 
 # diffs
 
 make diff
- -> Generates diffs for all diffs in english (see above): iuf-rulebook-$branch-diff-2013.pdf and iuf-rulebook-$branch-diff-2011.pdf
+ -> Generates diffs for all diffs in english (see above)
+ => iuf-rulebook-$branch-diff-2013.pdf, iuf-rulebook-$branch-diff-2011.pdf
 
-make diff $diff:2013
- -> Generates diff for the given version in english: iuf-rulebook-$branch-diff-2013.pdf
+make diff $diff=2013
+ -> Generates diff for the given version in english
+ => iuf-rulebook-$branch-diff-2013.pdf
 
-make diff $lang:de
- -> Generates diff for all diffs in the given language: iuf-rulebook-$branch-diff-2013-de.pdf and iuf-rulebook-$branch-diff-2011.pdf
+make diff $lang=de
+ -> Generates diff for all diffs in the given language
+ => iuf-rulebook-$branch-diff-2013-de.pdf and iuf-rulebook-$branch-diff-2011-de.pdf
 
-make diff $diff:2013 $lang:de
- -> Generates diff for the given version in the given language: iuf-rulebook-$branch-diff-2013-de.pdf
+make diff $diff=2013 $lang=de
+ -> Generates diff for the given version in the given language
+ => iuf-rulebook-$branch-diff-2013-de.pdf
 
 # Tailored editions
 
-make tailored $comp:xstyle
- -> Generates the rulebook only for the given competition in english: iuf-rulebook-$branch-xstyle.pdf
+make tailored $comp=xstyle
+ -> Generates the rulebook only for the given competition in english
+ => iuf-rulebook-$branch-xstyle.pdf
 
-make tailored $comp:xstyle $lang:de
- -> Generates the rulebook only for the given competition in the given language: iuf-rulebook-$branch-xstyle-de.pdf
+make tailored $comp=xstyle $lang=de
+ -> Generates the rulebook only for the given competition in the given language
+ => iuf-rulebook-$branch-xstyle-de.pdf
 
-make tailored $comp:xstyle $audience:competitors
- -> Generates the rulebook only for the given competiton and the given audience in english: iuf-rulebook-$branch-xstyle-competitors.pdf
+make tailored $comp=xstyle $audience=competitors
+ -> Generates the rulebook only for the given competiton and the given audience in english
+ => iuf-rulebook-$branch-xstyle-competitors.pdf
 
-make tailored $comp:xstyle $audience:competitors $lang:de
- -> Generates the rulebook only for the given competition, given audience and given language: iuf-rulebook-$branch-xstyle-competitors-de.pdf
+make tailored $comp=xstyle $audience=competitors $lang=de
+ -> Generates the rulebook only for the given competition, given audience and given language: 
+ => iuf-rulebook-$branch-xstyle-competitors-de.pdf
 ```
