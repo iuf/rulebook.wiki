@@ -1,5 +1,7 @@
 # Structure
 
+**! Caution: This is work-in-progress and taxonomy is not final yet, see todo at the end !**
+
 ## Repos
 
 | Branch | Description                    | Rulebook Versions/Files                                 |
@@ -91,3 +93,12 @@ make tailored $comp=xstyle $audience=competitors $lang=de
  -> Generates the rulebook only for the given competition, given audience and given language: 
  => iuf-rulebook-$branch-xstyle-competitors-de.pdf
 ```
+
+# Todo
+
+Some naming conventions need to be agreed on:
+
+- Diff-filename: Currently `diff-branches`. Comments gossi: Sounds a bit weird and not very belonging to the rulebook generation process at all
+- Tailored: Don't know if tailored is the correct term here
+- $audience: Comment gossi: I really like it, though it needs some predefined values I guess (there only is competitors, but could also be organizers, etc. which will be the default)
+- $competition: Comment gossi: Not quite sure about comp or maybe also section/chapter which may be better.
