@@ -1,6 +1,6 @@
-# Structure
-
 **! Caution: This is work-in-progress and taxonomy is not final yet, see todo at the end !**
+
+# Structure
 
 ## Repos
 
