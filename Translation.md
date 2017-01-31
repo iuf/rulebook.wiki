@@ -18,4 +18,27 @@ The translation process proceeds as such:
 12. Possible last step: After complete translation of the rulebook into a language, the IUF Board could vote to accept the translation as the IUF Rulebook for that language.
 
 # Translation Volunteers: How to use Transifex
-Transifex is the platform
+[Transifex](https://www.transifex.com) is a sophisticated translation platform that the IUF uses for its Rulebook translation.
+
+## First steps
+In order to help with the translation process, you must create an account and join the IUF translation team.
+
+### Create an account
+Sign up for a transifex account here: [https://www.transifex.com/signup/](https://www.transifex.com/signup/)
+
+1. Create a username and password.
+2. Fill out some additional information. Under Department choose "Localization" and under Job Title choose "Translator".
+![Fill out additional information](https://unicycling.org/files/github-wiki/transifex-01.jpg)
+3. Choose "join an existing project".
+![join an existing project](https://unicycling.org/files/github-wiki/transifex-02.jpg)
+4. Add the languages that you speak. **Make sure** to choose the base version of the language (e.g. 'fr'). In addition, you can choose the country-specific version of the language if you like (e.g. 'fr_CA'), but the base language is of most importance.
+![Add languages](https://unicycling.org/files/github-wiki/transifex-03.jpg)
+5. Click 'get started' and then confirm your email address
+
+### Join the IUF Team
+The easiest way to Join the IUF Team is to get to the current Rulebook project page here: https://www.transifex.com/iuf/rulebook-2017/
+Then click join team.
+![Join team](https://unicycling.org/files/github-wiki/transifex-04.jpg)
+
+You can also search for "IUF Rulebook" and join the "Rulebook: 2017" project.
+
