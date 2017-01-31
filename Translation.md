@@ -51,13 +51,31 @@ You should now be able to see (upon refreshing) the Rulebook: 2017 project dashb
 
 With your account on Transifex now set up, you are ready to begin translating. Before you begin translating, please confirm with the [IUF Rulebook Director](mailto:rulebook@unicycling.org) (Scott Wilton) or your language's coordinator (e.g. François Werner for French) to confirm where your translation efforts should be focused.
 
-Also, read the guide on the Transifex website on how to use the web editor for Translation. [Transifex Guide](https://docs.transifex.com/translation/translating-with-the-web-editor). After reading this page, come back here for some specific notes for our project. The following text assumes that you have already read the Transifex Guide to the web editor.
+Also, read the guide on the Transifex website on how to use the web editor for Translation. [Transifex Guide](https://docs.transifex.com/translation/translating-with-the-web-editor). After reading that guide, come back here for some specific notes for our project. The following text assumes that you have already read the Transifex Guide to the web editor.
 
 ### Starting to Translate
 
 For the IUF Rulebook, the "list of resources" is divided up by Rulebook Chapter (e.g. urban_jumps, or road_racing). Select the chapter given to you by a translation coordinator to begin translating.
 
 The strings available for translation are shown in the order that they are written in the IUF Rulebook for that chapter. The strings may be headers, chapter names, titles, paragraph text, etc. Really anything that could be translated in the Rulebook, in the order things are displayed in the rulebook. In general, short text is a header or section title of some sort, while longer text is actual rule text.
+
+Along with simple text, there will also be some LaTeX markup (or commands) that describe things about how the text should be displayed. The next section will go over that in more detail. In the Transifex Guide (the one you just finished reading remember), it mentions the copy function.
+![Copy icon](https://docs.transifex.com/uploads/copy-source.png)
+If the text you are translating has any LaTeX markup in it, it is best to use the copy function and replace the text with the markup exactly.
+
+### LaTeX Markup and How to Translate Around It
+
+The translation software automatically removes most LaTeX markup, but some of it must be left in because it is relevant to the translation. One example is when a few words are bolded in a sentence, when translated, those words should still be translated.
+
+Here is an explanation of many of the relevant LaTeX markup commands, to help you translate correctly. The majority of LaTeX commands start with `\` but not always.
+
+* `\textbf{word}` - This makes "word" bold. For example `This is \textbf{two bold} words.` becomes: "This is **two bold** words." 
+
+* `\textit{word}` - This makes "word" italics.
+
+### Choices of Words in the Rulebook
+
+According to a new proposal in the Main Rulebook committe
 
 ### Unclear, confusing, or poor Rulebook Text
 
