@@ -73,9 +73,23 @@ Here is an explanation of many of the relevant LaTeX markup commands, to help yo
 
 * `\textit{word}` - This makes "word" italics.
 
-### Choices of Words in the Rulebook
+* Single Dash (`-`) - Single dashes are used to join hyphenated words (like `age-group`) and to designate a range (like `ages 0-10`).
 
-According to a new proposal in the Main Rulebook committe
+* Double Dash (`--`) - A double dash is used to produce a long dash which is used as punctuation in English sentences. If your language also uses a long dash as punctuation (e.g. German), please insert them with a space on either side. For example `This is a sentence part -- and here is another -- but we continue.` If your language does not use a long dash for punctuation, please insert appropriate punctuation to translate the sentence correctly.
+
+* Ellipsis (`...`) - These are inserted into the document with the LaTeX code of `\ldots`. At the time of writing this is only used in one place in the rulebook. Simply copy this LaTeX directly into the translated version.
+
+* Quotes (`"`) - In LaTeX a starting quote mark is two individual characters like this `\`\``. A finish quote mark is two individual characters like this `''`. The normal quote character `"` should never be used. For example: `He said, ``This is a quote'' yesterday.`
+
+#### Gender
+
+According to a new proposal in the Main Rulebook committee, there should not be any references to `gender` or (biological) `sex` in the Rulebook, but instead references should only be made to `male` or `female` when differentiation is needed (for example when talking about age-groups or starting heats). This has been done out of respect for the difficulties of defining `gender`. The English version of the Rulebook will not have any reference to gender or sex in it when you begin translating, and neither should the translated versions.
+
+In addition, the rulebook often makes use of the English grammatical construct of the [singular they](https://en.wikipedia.org/wiki/Singular_they) as a gender-neutral pronoun. For example, `The riders must bring their unicycle to the starting line. They must be ready when the gun goes off.` (This is not real rule text, only an illustrative example.) This has been done to remain gender neutral whenever possible. 
+
+When translating, non-native English speakers should take care that sometimes "they" is singular and sometimes plural and to translate carefully. A language that does not have a generally recognized and understood gender-neutral singular pronoun will need to come up with a general policy for these situations. This policy will be added to this document on a per-language basis here below.
+
+## Translation Memory and Concordance Search
 
 ### Unclear, confusing, or poor Rulebook Text
 
