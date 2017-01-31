@@ -79,7 +79,7 @@ Here is an explanation of many of the relevant LaTeX markup commands, to help yo
 
 * Ellipsis (`...`) - These are inserted into the document with the LaTeX code of `\ldots`. At the time of writing this is only used in one place in the rulebook. Simply copy this LaTeX directly into the translated version.
 
-* Quotes (`"`) - In LaTeX a starting quote mark is two individual characters like this ` \` \` `. A finish quote mark is two individual characters like this `''`. The normal quote character `"` should never be used. For example: `He said, ``This is a quote'' yesterday.`
+* Quotes (`"`) - In LaTeX a starting quote mark is two individual characters like this `TODO`. A finish quote mark is two individual characters like this `''`. The normal quote character `"` should never be used. For example: `He said, TODO This is a quote'' yesterday.`
 
 #### Gender
 
@@ -91,6 +91,15 @@ When translating, non-native English speakers should take care that sometimes "t
 
 ## Translation Memory and Concordance Search
 
+There are many terms that are repeated throughout the rulebook. They should be translated the same way each time. Transifex has the "Concordance Search" to help with this. Many of the terms are defined in Chapter 1: General (specifically in the Definitions section) but not always.
+
+In addition, there are some chapter heading and rules that are exactly the same in multiple (or all) chapters. Examples include the duplication of a starting rule between the Road and Muni chapters, or chapter headings like "Competitor Rules". This text should be translated the same way each time. Transifex has "Translation Memory" to help with this.
+
+Please read the `[Transifex Guide on Using Translation Memory and Concordance Search](https://docs.transifex.com/translation/using-translation-memory-and-concordance-search)` in its entirely to understand how this works.
+
 ### Unclear, confusing, or poor Rulebook Text
 
+Finally, when translating, users may come across Rulebook Text that is unclear, confusing, or poor. When in doubt, you should also contact an expert like the [Rulebook Director](mailto:rulebook@unicycling.org) (Scott Wilton). Sometimes this can be because a word has multiple meanings in English and the meaning is not 100% clear to the translator. Other times this is because the rule itself is poorly written.
+
+Transifex also has the Comment Tool which can be used for this, as described in [this guide](https://docs.transifex.com/translation/tools-in-the-editor).
 
