@@ -1,5 +1,5 @@
 # Overview
-The IUF Rulebook is written in LaTex, which is a typesetting programming language. This allows us to take plain text with some formatting rules which is then automatically compiled into a nice looking pdf document with automatically numbered sections, generated Table of Contents with in-document hyperlinks and other features. It also allows for a nice system of translation through the Transifex website. Volunteers that are only helping with the actual translation can proceed to the "**Translation Volunteers**" section below.
+The IUF Rulebook is written in LaTex, which is a typesetting markup language. This allows us to take plain text with some formatting rules which is then automatically compiled into a nice looking pdf document with automatically numbered sections, generated Table of Contents with in-document hyperlinks and other features. It also allows for a nice system of translation through the Transifex website. Volunteers that are only helping with the actual translation can proceed to the "**Translation Volunteers**" section below.
 
 ## Behind the scenes: Preparing the translation
 The translation process proceeds as such:
@@ -26,7 +26,7 @@ In order to help with the translation process, you must create an account and jo
 ### Create an account
 Sign up for a transifex account here: [https://www.transifex.com/signup/](https://www.transifex.com/signup/)
 
-1. Create a username and password.
+1. Create a username and password and pick your first and last name. 
 2. Fill out some additional information. Under Department choose "Localization" and under Job Title choose "Translator".
 ![Fill out additional information](https://unicycling.org/files/github-wiki/transifex-01.jpg)
 3. Choose "join an existing project".
@@ -95,7 +95,7 @@ There are many terms that are repeated throughout the rulebook. They should be t
 
 In addition, there are some chapter heading and rules that are exactly the same in multiple (or all) chapters. Examples include the duplication of a starting rule between the Road and Muni chapters, or chapter headings like "Competitor Rules". This text should be translated the same way each time. Transifex has "Translation Memory" to help with this.
 
-Please read the `[Transifex Guide on Using Translation Memory and Concordance Search](https://docs.transifex.com/translation/using-translation-memory-and-concordance-search)` in its entirely to understand how this works.
+Please read the [Transifex Guide on Using Translation Memory and Concordance Search](https://docs.transifex.com/translation/using-translation-memory-and-concordance-search) in its entirely to understand how this works.
 
 ### Unclear, confusing, or poor Rulebook Text
 
