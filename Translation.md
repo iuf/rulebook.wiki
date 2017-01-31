@@ -42,3 +42,23 @@ Then click join team.
 
 You can also search for "IUF Rulebook" and join the "Rulebook: 2017" project.
 
+You should now be able to see (upon refreshing) the Rulebook: 2017 project dashboard.
+![Dashboard](https://unicycling.org/files/github-wiki/transifex-05.jpg)
+
+## Translating
+
+### Before Translating
+
+With your account on Transifex now set up, you are ready to begin translating. Before you begin translating, please confirm with the [IUF Rulebook Director](mailto:rulebook@unicycling.org) (Scott Wilton) or your language's coordinator (e.g. François Werner for French) to confirm where your translation efforts should be focused.
+
+Also, read the guide on the Transifex website on how to use the web editor for Translation. [Transifex Guide](https://docs.transifex.com/translation/translating-with-the-web-editor). After reading this page, come back here for some specific notes for our project. The following text assumes that you have already read the Transifex Guide to the web editor.
+
+### Starting to Translate
+
+For the IUF Rulebook, the "list of resources" is divided up by Rulebook Chapter (e.g. urban_jumps, or road_racing). Select the chapter given to you by a translation coordinator to begin translating.
+
+The strings available for translation are shown in the order that they are written in the IUF Rulebook for that chapter. The strings may be headers, chapter names, titles, paragraph text, etc. Really anything that could be translated in the Rulebook, in the order things are displayed in the rulebook. In general, short text is a header or section title of some sort, while longer text is actual rule text.
+
+### Unclear, confusing, or poor Rulebook Text
+
+
