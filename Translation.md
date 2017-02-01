@@ -103,3 +103,13 @@ Finally, when translating, users may come across Rulebook Text that is unclear, 
 
 Transifex also has the Comment Tool which can be used for this, as described in [this guide](https://docs.transifex.com/translation/tools-in-the-editor).
 
+## Translated Rulebook PDFs
+
+A draft version of the translated rulebook is automatically created once a day. This rulebook includes all text that has been _translated and reviewed_ on Transifex. The automatic builds can be found at https:<nolink>//unicycling.org/files/temp/upload/iuf-rulebook-2017-XX.pdf where `XX` is the language code (e.g. `de`, `fr`, `jp`, etc.)
+
+Links:  
+https://unicycling.org/files/temp/upload/iuf-rulebook-2017-de.pdf  
+https://unicycling.org/files/temp/upload/iuf-rulebook-2017-fr.pdf  
+https://unicycling.org/files/temp/upload/iuf-rulebook-2017-jp.pdf
+
+
