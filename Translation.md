@@ -26,8 +26,8 @@ In order to help with the translation process, you must create an account and jo
 ### Create an account
 Sign up for a transifex account here: [https://www.transifex.com/signup/](https://www.transifex.com/signup/)
 
-1. Create a username and password and pick your first and last name. 
-2. Fill out some additional information. Under Department choose "Localization" and under Job Title choose "Translator".
+1. Create a username and password. 
+2. Fill out some additional information. Add your first and last name. Under Department choose "Localization" and under Job Title choose "Translator".
 ![Fill out additional information](https://unicycling.org/files/github-wiki/transifex-01.jpg)
 3. Choose "join an existing project".
 ![join an existing project](https://unicycling.org/files/github-wiki/transifex-02.jpg)
