@@ -1,22 +1,6 @@
 # Overview
 The IUF Rulebook is written in LaTex, which is a typesetting markup language. This allows us to take plain text with some formatting rules which is then automatically compiled into a nice looking pdf document with automatically numbered sections, generated Table of Contents with in-document hyperlinks and other features. It also allows for a nice system of translation through the Transifex website. Volunteers that are only helping with the actual translation can proceed to the "**Translation Volunteers**" section below.
 
-## Behind the scenes: Preparing the translation
-The translation process proceeds as such:
-
-1. The English IUF Rulebook is written in LaTeX
-2. The English rulebook is committed using git and pushed to the GitHub server.
-3. The automatic build processes is started using Travis CI
-4. The build process takes each chapter and produces 'strings' of text to be translated
-5. These strings are uploaded to the Transifex server for translation
-6. IUF Volunteers translate these 'strings' into other languages
-7. Approved IUF Volunteers review and confirm these translations to ensure they are correct and preserve LaTeX formatting
-8. The build process downloads the translated strings from Transifex
-9. Anywhere a string has been translated, it is applied to the rulebook for that language
-10. The build process creates a translated pdf output of the rulebook. For any string that has not yet been translated, the build uses the original English text.
-11. The translated pdf is uploaded to the IUF server where users can view the draft translated rulebook.
-12. Possible last step: After complete translation of the rulebook into a language, the IUF Board could vote to accept the translation as the IUF Rulebook for that language.
-
 # Translation Volunteers: How to use Transifex
 [Transifex](https://www.transifex.com) is a sophisticated translation platform that the IUF uses for its Rulebook translation.
 
@@ -49,7 +33,7 @@ You should now be able to see (upon refreshing) the Rulebook: 2017 project dashb
 
 ### Before Translating
 
-With your account on Transifex now set up, you are ready to begin translating. Before you begin translating, please confirm with the [IUF Rulebook Director](mailto:rulebook@unicycling.org) (Scott Wilton) or your language's coordinator (e.g. François Werner for French) to confirm where your translation efforts should be focused.
+With your account on Transifex now set up, you are ready to begin translating. Before you begin translating, please confirm with the [IUF Rulebook Director](mailto:rulebook@unicycling.org) (Scott Wilton) or your language's coordinator (e.g. François Wurmser for French) to confirm where your translation efforts should be focused.
 
 Also, read the guide on the Transifex website on how to use the web editor for Translation. [Transifex Guide](https://docs.transifex.com/translation/translating-with-the-web-editor). After reading that guide, come back here for some specific notes for our project. The following text assumes that you have already read the Transifex Guide to the web editor.
 
@@ -95,7 +79,7 @@ There are many terms that are repeated throughout the rulebook. They should be t
 
 In addition, there are some chapter heading and rules that are exactly the same in multiple (or all) chapters. Examples include the duplication of a starting rule between the Road and Muni chapters, or chapter headings like "Competitor Rules". This text should be translated the same way each time. Transifex has "Translation Memory" to help with this.
 
-Please read the [Transifex Guide on Using Translation Memory and Concordance Search](https://docs.transifex.com/translation/using-translation-memory-and-concordance-search) in its entirely to understand how this works.
+Please read the [Transifex Guide on Using Translation Memory and Concordance Search](https://docs.transifex.com/translation/using-translation-memory-and-concordance-search) in its entirety to understand how this works.
 
 ### Unclear, confusing, or poor Rulebook Text
 
