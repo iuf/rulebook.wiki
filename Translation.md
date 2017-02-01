@@ -79,7 +79,7 @@ Here is an explanation of many of the relevant LaTeX markup commands, to help yo
 
 * Ellipsis (`...`) - These are inserted into the document with the LaTeX code of `\ldots`. At the time of writing this is only used in one place in the rulebook. Simply copy this LaTeX directly into the translated version.
 
-* Quotes (`"`) - In LaTeX a starting quote mark is two individual characters like this `TODO`. A finish quote mark is two individual characters like this `''`. The normal quote character `"` should never be used. For example: `He said, TODO This is a quote'' yesterday.`
+* Quotes (`"`) - In LaTeX a starting quote mark is two individual characters like this ``` `` ```. A finish quote mark is two individual characters like this `''`. The normal quote character `"` should never be used. For example: ```He said, `` This is a quote'' yesterday.```
 
 #### Gender
 
