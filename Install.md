@@ -49,7 +49,7 @@ If you want to build the translated rulebook locally, you need to set up access 
 ```
 tx init --host=https://www.transifex.com
 ```
-It will ask `So, do you have an api token?`. Answer `yes` and enter the api token given to you by Scott.
+It will ask `So, do you have an api token?`. Answer `yes` and enter the api token given to you by Scott. If you don't know who Scott is, you probably shouldn't receive permission for the IUF Transifex project ;).
 
 (If you are asked `tx: There is already a tx folder! Do you want to delete it and reinit the project?`, answer `yes`.)
 
