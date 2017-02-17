@@ -36,7 +36,7 @@ On most linux systems, `sudo apt-get install po4a` should be sufficient. Install
 
 Some additional LaTeX packages must be installed that may not be in the default texlive package you have installed. First check that the texlive package manager installed correctly with `tlmgr --version`. Also some setup in the repository is required before the makefile will work.
 
-Run `./scripts/install-dependencies.sh` from the repository root.
+Run `./scripts/install-dependencies.sh` from the repository root to take care of both of these issues.
 
 # Additional Setup
 
