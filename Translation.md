@@ -87,6 +87,14 @@ Finally, when translating, users may come across Rulebook Text that is unclear, 
 
 Transifex also has the Comment Tool which can be used for this, as described in [this guide](https://docs.transifex.com/translation/tools-in-the-editor).
 
+## Reviewing Translations
+
+Every string of text that is translated by a volunteer must also be reviewed. The reviewer can never be the same person as the original translator. Transifex has a built process for reviewing translations. The job of the reviewer is to make sure that the translation conforms to the criteria described above, along with ensuring that the actual text is translated accurately and consistently. As such, a single reviewer should review an entire chapter (or at least a subchapter). People interested in reviewing a chapter must be given permission by the IUF Rulebook Director within the Transifex software in order to be able to review the strings. Please read the [Transifex Tutorial on Reviewing](https://docs.transifex.com/translation/reviewing-strings/) for details on this process.
+
+### Additional Considerations for Multiple Reviewers
+
+The transifex software is designed such that each translated string either is "reviewed" or "unreviewed". What this means is that if one person has already reviewed a string, then a second reviewer cannot mark the string as additionally reviewed. Transifex is not explicitly designed to have multiple reviewers for a chapter. Thus, for any chapter that has multiple people reviewing the translations, the first reviewer proceeds as normal, following the instructions above. Then as the second reviewer goes through the translations, in any case where the first reviewer approved the translation, and the second reviewer agrees, they simply leave the translation string in the "reviewed" state. If the second reviewer disagrees with a translated a string that the first reviewer approved, they should mark the string back to "unreviewed" and leave a comment ([tutorial here](https://docs.transifex.com/translation/tools-in-the-editor)) and/or contact the first reviewer and original author directly to attempt to correct that translation.
+
 ## Translated Rulebook PDFs
 
 A draft version of the translated rulebook is automatically created once a day. This rulebook includes all text that has been _translated and reviewed_ on Transifex. The automatic builds can be found at https:<nolink>//unicycling.org/files/temp/upload/iuf-rulebook-2017-XX.pdf where `XX` is the language code (e.g. `de`, `fr`, `jp`, etc.)
